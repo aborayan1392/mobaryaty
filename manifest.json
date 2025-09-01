@@ -1,6 +1,6 @@
 {
-  "name": "تطبيقي PWA",
-  "short_name": "تطبيقي",
+  "name": "مباريات PWA",
+  "short_name": "مباريات",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",
